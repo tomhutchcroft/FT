@@ -19,10 +19,12 @@ const articles = [
  ['christmas-quiz.html','FT Weekend Quiz: Fleetwood Mac, Gordon Brown and a Belgian invention'],
  ['december-17-quiz.html','FT Weekend Quiz: Willy Russell, Guillermo del Toro and an Australian island'],
  ['december-15-quiz.html','FT Weekend Quiz: Mother Teresa, Shrek and a tightrope walk'],
+ ['december-21-quiz.html','FT Weekend Quiz: Aladdin, Take That and an Ethiopian church'],
  ['boxing-day-answers.html','FT Weekend Quiz solutions — Boxing Day'],
  ['christmas-answers.html','FT Weekend Quiz solutions — Christmas Day'],
  ['december-17-answers.html','FT Weekend Quiz solutions — 17 December'],
- ['december-15-answers.html','FT Weekend Quiz solutions — 15 December']
+ ['december-15-answers.html','FT Weekend Quiz solutions — 15 December'],
+ ['december-21-answers.html','FT Weekend Quiz solutions — 21 December']
 ];
 function getLocal(key){try{return localStorage.getItem(key)==='true'}catch(_){return false}}
 function setLocal(key,value){try{localStorage.setItem(key,String(value))}catch(_){}}
